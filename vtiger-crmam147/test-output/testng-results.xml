@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="2" passed="2" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-02-26T22:23:56 IST" name="Default suite" finished-at="2026-02-26T22:23:56 IST" duration-ms="81">
+    <groups>
+    </groups>
+    <test started-at="2026-02-26T22:23:56 IST" name="Default test" finished-at="2026-02-26T22:23:56 IST" duration-ms="81">
+      <class name="types_of_execution.Demo1Test">
+        <test-method signature="case1()[pri:0, instance:types_of_execution.Demo1Test@3c46e67a]" started-at="2026-02-26T22:23:56 IST" name="case1" finished-at="2026-02-26T22:23:56 IST" duration-ms="12" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- case1 -->
+        <test-method signature="case11()[pri:0, instance:types_of_execution.Demo1Test@3c46e67a]" started-at="2026-02-26T22:23:56 IST" name="case11" finished-at="2026-02-26T22:23:56 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- case11 -->
+      </class> <!-- types_of_execution.Demo1Test -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
